@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google Fonts Pre Connect -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Ziad-test">
+    <meta property="og:discription" content="صفحه لوجن اعم ">
+    <meta property="og:image" content="./Zi.png">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .content {
+            padding: 10px;
+            justify-content: center;
+            margin: 1px;
+            align-items: center;
+            width: 300px;
+            height: 300px;
+            margin: 10px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px black;
+            border: 1px solid black;
+        }
+        
+        .content-h1 {
+            color: #4facfe;
+            font-size: 32px;
+        }
+        
+        span {
+            color: #00f2fe;
+        }
+        
+        .content-email {
+            padding: 10px;
+            margin: 20px;
+        }
+        
+        .content-email label {
+            display: block;
+            align-items: left;
+            text-align: left;
+            font-size: 16px;
+        }
+        
+        .content-email input {
+            width: 99%;
+            height: 26px;
+            border: none;
+            border-bottom: 1px solid black;
+            outline: none;
+        }
+        
+        input:focus {
+            border-bottom: 2px solid #6a82fb;
+            box-shadow: 0 4px 10px rgba(106, 130, 251, 0.3);
+        }
+        
+        .content-pass {
+            padding: 10px;
+            margin: 20px;
+        }
+        
+        .content-pass label {
+            display: block;
+            align-items: left;
+            text-align: left;
+            font-size: 16px;
+        }
+        
+        .content-pass input {
+            width: 99%;
+            height: 26px;
+            border: none;
+            border-bottom: 1px solid black;
+            outline: none;
+        }
+        
+        input:focus {
+            border-bottom: 2px solid #6a82fb;
+            box-shadow: 0 4px 10px rgba(106, 130, 251, 0.3);
+        }
+        
+        .btn {
+            justify-content: center;
+            padding: 30px;
+        }
+        
+        .btn1 {
+            width: 140px;
+            height: 30px;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            font-size: 16px;
+            font-weight: bold;
+            color: #00f2fe;
+            transition: all 0.2s ease;
+        }
+        
+        .btn-sp {
+            color: #4facfe;
+        }
+        
+        .btn1:hover {
+            background-color: #cecece;
+            transform: scale(1.05);
+        }
+        
+        .btn1:active {
+            transform: scale(0.95);
+        }
+    </style>
+    <title>Login </title>
+</head>
+
+<body>
+    <section class="content">
+        <form>
+            <h1 class="content-h1">Lo<span>gin</span></h1>
+            <div class="content-email">
+                <label>email</label>
+                <input type="email" required placeholder="Email">
+            </div>
+            <div class="content-pass">
+                <label>Password</label>
+                <input type="password" required placeholder="password">
+                <div class="btn">
+                    <button type="submit" class="btn1">sub<span class="btn-sp">mint</span></button>
+                </div>
+            </div>
+        </form>
+    </section>
+</body>
+
+</html>
